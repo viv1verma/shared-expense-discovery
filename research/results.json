@@ -1,7 +1,7 @@
 {
   "links": { "site": null, "survey_form": null },
   "golden": { "labelled": null, "relevance_agree": null, "barrier_agree": null, "where_it_failed": null },
-  "model_eval": { "passed": null, "total": null },
+  "model_eval": { "chats": 10, "total": 30, "groq_right": 8, "groq_total": 10, "gemini_right": 19, "gemini_total": 20, "date": "2026-12-30" },
   "user_tests": [
     { "who": null, "task": null, "result": null, "learned": null },
     { "who": null, "task": null, "result": null, "learned": null },

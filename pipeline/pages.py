@@ -26,6 +26,6 @@ for name in ("evidence-log", "survey-summary"):
     t = (ROOT / f"research/{name}.md").read_text(); d = ROOT / f"public/{name}"; d.mkdir(exist_ok=True)
     (d / "index.html").write_text(f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(t.split(chr(10))[0].strip("# "))}</title>
-<link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/engine/engine.css"></head><body><header class="top"><div class="wrap"><div class="bar"><b>Research</b><a href="/">Same Page</a><a href="/engine/">Discovery engine</a><a href="/evidence-log/">Evidence log</a><a href="/survey-summary/">Survey</a></div></div></header>
+<link rel="stylesheet" href="/fonts/anek.css"><link rel="stylesheet" href="/docs.css"></head><body><header><div class="wrap"><a class="home" href="/">Same Page</a><nav><a href="/engine/">Research</a><a href="/evidence-log/">Evidence log</a><a href="/survey-summary/">Survey</a></nav></div></header>
 <main class="wrap">{md(t)}</main><footer><div class="wrap">A student research project. Not affiliated with Splitwise.</div></footer></body></html>
 ''')

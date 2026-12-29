@@ -1,5 +1,7 @@
 {
-  "outputDirectory": "public",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "functions": {
     "api/*.js": {

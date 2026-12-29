@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --color-slip: var(--slip);
+    --color-slip-deep: var(--slip-deep);
+    --color-doubt: var(--doubt);
+    --color-doubt-wash: var(--doubt-wash);
+    --font-heading: var(--font-sans);
+    --font-sans: 'Anek Latin', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* An Indian bill book: white slip, pink duplicate, carbon-blue ink. */
+    color-scheme: light;
+    --background: #ffffff;
+    --foreground: #171a45;
+    --card: #ffffff;
+    --card-foreground: #171a45;
+    --popover: #ffffff;
+    --popover-foreground: #171a45;
+    --primary: #2532ad;
+    --primary-foreground: #ffffff;
+    --secondary: #eceefb;
+    --secondary-foreground: #171a45;
+    --muted: #f3f4fb;
+    --muted-foreground: #50537a;
+    --accent: #eceefb;
+    --accent-foreground: #171a45;
+    --destructive: #a3123a;
+    --border: #d5d8ee;
+    --input: #7f83ad;
+    --ring: #2532ad;
+    --slip: #ffd3da;
+    --slip-deep: #e27f93;
+    /* Marigold is only for something a person must decide or check. Never for a plain assumption. */
+    --doubt: #7a4300;
+    --doubt-wash: #ffd45c;
+    --radius: 0.5rem;
+}
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}
+
+@layer utilities {
+  /* A slip torn off the bill book: toothed bottom edge. */
+  .torn {
+    --t: 14px;
+    padding-bottom: calc(var(--t) + 1rem);
+    mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / var(--t) 100%;
+  }
+}
+@keyframes flash { from { background-color: var(--doubt-wash); } to { background-color: transparent; } }
+.flash { animation: flash 1.6s ease-out; border-radius: 0.25rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

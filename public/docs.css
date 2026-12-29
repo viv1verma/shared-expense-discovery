@@ -1,0 +1,9 @@
+/* Written pages: evidence log and survey summary. Same colours and type as src/index.css. */
+:root{color-scheme:light;--ink:#171a45;--blue:#2532ad;--line:#d5d8ee;--soft:#50537a}
+*{box-sizing:border-box;min-width:0}body{margin:0;color:var(--ink);background:#fff;font:18px/1.5 "Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}header{background:#ffd3da}header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;padding-block:12px}
+a{color:var(--blue)}header a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}header a:hover{text-decoration:underline}.home{font-size:24px;font-weight:800;letter-spacing:-.02em}nav{display:flex;flex-wrap:wrap;gap:0 20px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+h1,h2,h3{line-height:1.1;text-wrap:balance}h1{font-size:clamp(38px,6vw,56px);font-weight:800;letter-spacing:-.02em;color:var(--blue);margin:36px 0 20px}h2{font-size:28px;margin:44px 0 10px}h3{font-size:22px;margin:32px 0 8px}li{margin:8px 0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line)}th{color:var(--blue);border-bottom:2px solid var(--blue)}code{font-size:.88em;overflow-wrap:anywhere}
+footer{margin-top:56px;padding:20px 0 40px;color:var(--soft)}

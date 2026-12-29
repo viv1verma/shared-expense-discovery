@@ -1,0 +1,25 @@
+{
+ "question": "What do people avoid saying about money owed?",
+ "saved": "30 December 2026",
+ "answer": "People avoid discussing money owed because asking for repayment or bringing up shared finances feels extremely awkward. This discomfort often leads individuals to delay asking or remain completely silent about debts.",
+ "points": [
+  {
+   "claim": "People find talking about money and asking for payment extremely awkward.",
+   "ids": [
+    "hacker_news:20758388",
+    "stack_exchange:interpersonal-1841",
+    "stack_exchange:interpersonal-4815"
+   ]
+  },
+  {
+   "claim": "Some individuals never ask for what is owed, resulting in debts going uncollected indefinitely.",
+   "ids": [
+    "stack_exchange:interpersonal-18265",
+    "stack_exchange:interpersonal-1841"
+   ]
+  }
+ ],
+ "against": [],
+ "gap": "The evidence does not reveal what specific phrasing or approaches people use when they finally decide to ask for money owed.",
+ "dropped": 0
+}
