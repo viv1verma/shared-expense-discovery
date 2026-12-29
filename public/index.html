@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same Page: settle a group's expenses together</title>
+<meta name="description" content="Paste what your group said about money. Get one ledger everyone can check, and one settlement everyone can agree to.">
+<link rel="stylesheet" href="/base.css"><link rel="stylesheet" href="/app.css"></head><body>
+<header class="top"><div class="wrap"><div class="bar"><b>Same Page</b><a href="/engine/">Discovery engine</a></div>
+<div class="hero" id="hero"><h1>Agree on the numbers while everyone still remembers them</h1>
+<p>Paste what your group said about money. You get a ledger you can check, the few things only the group can decide, and one message that closes it.</p></div></div></header>
+<main class="wrap">
+<section id="s1"><div class="paste"><div>
+<label for="chat">Your group's messages or notes</label>
+<textarea id="chat" rows="13" placeholder="Paste the part of the chat about money, or just type what you remember."></textarea>
+<div class="row"><button class="main" id="read">Read it</button><span id="busy" class="soft" role="status"></span></div><div id="err1" class="err" role="alert" hidden></div></div>
+<aside><h3>Try an example</h3><div id="samples"></div>
+<label for="me">Which name are you? <small>(optional)</small></label><input id="me" maxlength="40" autocomplete="off">
+<h3>Before you paste</h3><p class="soft">Use first names or initials. Phone numbers, UPI IDs and card numbers are hidden in your browser before anything is sent. This page stores nothing. The text goes to Google's Gemini model to be read, and Google may keep it under its own terms.</p></aside></div></section>
+<section id="s2" hidden>
+<div class="split"><div>
+<div id="ask"></div>
+<div class="head"><h2>What was spent</h2><button id="add">Add an expense</button></div><p class="soft">Every line shows where it came from. Change anything that's wrong.</p><div id="led"></div><div id="pays"></div><div id="left"></div></div>
+<aside class="sum"><div id="sum"></div></aside></div>
+<section id="terms"><h2>Agree how it closes</h2><div class="termgrid"><div><label for="by">Everyone settles by</label><input id="by" type="date"><small id="byhint"></small></div>
+<div><label for="small">Transfers under this amount</label><select id="small"><option value="0">Settle them all</option><option value="50">Let go of anything under ₹50</option><option value="100">Let go of anything under ₹100</option><option value="200">Let go of anything under ₹200</option></select><small>Deciding now stops small amounts sitting open.</small></div>
+<div><label for="title">What was this for?</label><input id="title" maxlength="50" value="our shared expenses"></div></div>
+<div class="row"><button class="main" id="write">Write the group message</button><span id="busy2" class="soft" role="status"></span></div><div id="err2" class="err" role="alert" hidden></div>
+<div id="noteBox" hidden><label for="note">Message to the group. Edit it, then post it yourself.</label><textarea id="note" rows="12"></textarea><div class="row"><button class="main" id="copy">Copy message</button><button id="copyLog">Copy test summary</button><span id="copied" class="soft" role="status"></span></div><small id="noteWhy"></small></div></section>
+<div class="row"><button id="again">Start over</button></div></section>
+</main><footer><div class="wrap">A student product concept. Not made by, or affiliated with, Splitwise. It never moves money or contacts anyone. Test summary holds counts only, no names or messages.</div></footer>
+<script type="module" src="/app.js"></script></body></html>

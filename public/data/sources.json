@@ -1,0 +1,52 @@
+{
+ "used": [
+  {
+   "source": "Apple App Store product pages",
+   "how": "Public web page, reviews shown on the page",
+   "rule": "robots.txt allows the path",
+   "note": "5 expense apps in the India store, plus Splitwise in US, UK, Singapore and UAE. About 10 to 20 reviews a page, so volume is capped."
+  },
+  {
+   "source": "Google Play app pages",
+   "how": "Public web page, reviews shown on the page",
+   "rule": "robots.txt allows /store/apps/details",
+   "note": "Splitwise, Tricount, Settle Up, Google Pay and PhonePe for India, in English and Hindi."
+  },
+  {
+   "source": "Hacker News comments",
+   "how": "Official public search API",
+   "rule": "Public API",
+   "note": "Not Indian. Used for first-hand stories, always shown separately."
+  },
+  {
+   "source": "Stack Exchange questions",
+   "how": "Official public API",
+   "rule": "Public API, content is CC BY-SA",
+   "note": "Interpersonal Skills, Personal Finance and Travel. Not India-specific."
+  },
+  {
+   "source": "Two India articles",
+   "how": "Public web pages",
+   "rule": "robots.txt allows the path",
+   "note": "Background only. Never counted."
+  }
+ ],
+ "left_out": [
+  {
+   "source": "Reddit",
+   "why": "robots.txt blocks all automated access and the public feed returns 403. Read it yourself and paste posts into Try it."
+  },
+  {
+   "source": "YouTube comments",
+   "why": "The comment endpoints are blocked for crawlers. The official API needs the owner's key. Paste comments into Try it."
+  },
+  {
+   "source": "Apple's RSS review feed and Google Play's review endpoint",
+   "why": "Both are blocked in robots.txt, which is why review volume is small."
+  },
+  {
+   "source": "Quora, MouthShut, Medium",
+   "why": "Their rules restrict crawlers or AI agents."
+  }
+ ]
+}

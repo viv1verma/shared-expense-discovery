@@ -1,0 +1,11 @@
+{
+  "links": { "site": null, "survey_form": null },
+  "golden": { "labelled": null, "relevance_agree": null, "barrier_agree": null, "where_it_failed": null },
+  "model_eval": { "passed": null, "total": null },
+  "user_tests": [
+    { "who": null, "task": null, "result": null, "learned": null },
+    { "who": null, "task": null, "result": null, "learned": null },
+    { "who": null, "task": null, "result": null, "learned": null }
+  ],
+  "next_iteration": null
+}

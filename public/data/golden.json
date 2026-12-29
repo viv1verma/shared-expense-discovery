@@ -1,0 +1,237 @@
+[
+ {
+  "id": "google_play:492560ee-6bb3-4ccb-89d1-982084d070e7",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&hl=en&gl=IN",
+  "text": "the app works fine and the ui is pleasantly fast, but way too noisy with notifications. i had notifications on for \"miscellaneous activity\" and got a notification to connect my bank account. that's not even activity of any kind, so now I don't trust your categorization and turn off everything. sorry, I guess my friends have to text me to remind me to look into splitwise now. EDIT:you've sent me a push notification AND an email.... why....",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "waiting_to_be_asked",
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "google_play:6438bde3-d353-459e-a435-2554e36beddc",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&hl=en&gl=IN",
+  "text": "Used to be a fairly useful app but now you can't add more than 4 expenses a day without paying, 2 of those you have to sit for 10 seconds while they advertise their paid service. Will probably try and find an alternative app that's less greedy",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "google_play:47c52147-1a53-4d33-aa88-11e9a4da0d10",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.tribab.tricount.android&hl=en_GB&gl=IN",
+  "text": "Free version less limited than similar apps. Great UX. The only thing I would improve is that there's no \"Invite\" button once a group is created, it's then called Share, which can be confusing.",
+  "engine": {
+   "relevant": false,
+   "barriers": []
+  }
+ },
+ {
+  "id": "google_play:8c1b2f67-4e31-44e0-8037-3db728838574",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&hl=en&gl=IN",
+  "text": "Changing my rating from 5 star to 1 star. Used to love splitwise earlier. Installed again after a year for a trip and its not allowing to add expenses, watching ad to add expense would have been still okay (Would have given you revenue as well), but not allowing to add is not feasible. Will take the group members phone and complete trip expenses and then uninstall it for good. Time to find another app for group splitting.",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "stack_exchange:interpersonal-10500",
+  "source": "stack_exchange",
+  "url": "https://interpersonal.stackexchange.com/questions/10500/how-to-tell-a-friend-i-wont-pay-them-for-a-favor-they-did-for-me",
+  "text": "… e calculated this from going back and looking at her browsing history in Netflix) and as a result, wishes me to pay for half the cost of a month of Netflix, or about $10. I do not feel I owe this person anything. First, there was no mention of payment at the time I borrowed their Netflix. Second, around the time this happened, I was helping her a lot with various computer problems she was having. Third, this happened about 4 to 5 months ago. Fourth, she co …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "no_agreed_terms"
+   ]
+  }
+ },
+ {
+  "id": "app_store:11364154607",
+  "source": "app_store",
+  "url": "https://apps.apple.com/gb/app/id458023433?see-all=reviews",
+  "text": "… ng things: you can’t see a total spend for a group. You can see by expense type so I had to go and change loads of entries to make them all one expense type. It’s either that or use a calculator with your backup notes!! You can’t see who owes what across your group. Only what people owe you. Not everyone was using Splitwise in my group, as I was the overall controller. But I couldn’t see what person B owed person C. There’s loads of alternative apps like t …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction",
+    "amount_doubt"
+   ]
+  }
+ },
+ {
+  "id": "google_play:c086bd7b-2d9b-45ef-83dd-e5b4e1820d01",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=cz.destil.settleup&hl=en&gl=IN",
+  "text": "Ads can be removed for a better experience.",
+  "engine": {
+   "relevant": false,
+   "barriers": []
+  }
+ },
+ {
+  "id": "app_store:11932395126",
+  "source": "app_store",
+  "url": "https://apps.apple.com/gb/app/id458023433?see-all=reviews",
+  "text": "First impressions good, but couple of big issues. I paid for the pro version of this app, and while I initially thought it was a great app, I’ve had a couple of issues with it. 1) one of my group members settled up without actually paying. Not a major issue outside the app, but it skewed what I was owed, and couldn’t be undone. I had to transfer all payments to a spreadsheet to make sure what the split was. 2) it doesn’t give a clear total or total split.  …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "settled_not_recorded",
+    "amount_doubt"
+   ]
+  }
+ },
+ {
+  "id": "app_store:14387858982",
+  "source": "app_store",
+  "url": "https://apps.apple.com/us/app/id458023433?see-all=reviews",
+  "text": "…  Bank connections are a joke, there’s no way to connect payment options like Zelle despite being one of the most requested features for almost 10 years now. There is no trust in the app to perform its basic function and charging users for absolutely everything drove each and every one of my friends away from the app. I wish they could turn it around and be honest with themselves about the value of their subscription, but until that happens I wouldn’t recom …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "google_play:7d980f47-3161-4a93-bc27-26bbc4f6fdd7",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&hl=en&gl=US",
+  "text": "Makes keeping track of who owes who money for what so easy. But it would be awesome if we could add a person without having to invite them to Splitwise. Makes it easier for tracking small IOUs without having to add the other person just for one or two things. Also, having a feature to mark specific items as settled for people who like to pay back certain things at a time. Update: They added a daily limit to how many expenses you can add. Booooooooooooooo.",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "stack_exchange:interpersonal-21429",
+  "source": "stack_exchange",
+  "url": "https://interpersonal.stackexchange.com/questions/21429/how-to-reply-to-dont-you-trust-me-when-asking-to-see-bill",
+  "text": "…  the original bills for utilities. I don't know why, but Bob gets together with another roommate named Dylan, and together they (allegedly) add up the bills and Dylan posts the amount each person owes on the group chat. Bob had complained that I hadn't paid my portion yet and I keep reminding him I need to see the original bill and he keeps coming up with excuses such as being tired or having forgotten a password. Bob said to me \"it's a bit inconvenient fo …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "amount_doubt"
+   ]
+  }
+ },
+ {
+  "id": "google_play:07985f5e-ce47-4753-8bd5-704d7cd042f1",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.tribab.tricount.android&hl=en_GB&gl=IN",
+  "text": "My active trip data suddenly vanished from the app with no archive option or way to view it. Chat support told me the data isn't lost on their end and offered a CSV export, which doesn't help when I'm mid-trip and still need to add expenses. A static spreadsheet isn't a fix for a live expense-tracking app. Completely unreliable, moving to another app immediately.",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "app_friction"
+   ]
+  }
+ },
+ {
+  "id": "google_play:9658610e-18e0-4e9a-9e04-7a9975b7189a",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&hl=en&gl=IN",
+  "text": "… ude specific members from sharing a particular expense. Personal expenses: Allow expenses to be added for one person only, without sharing them with the group. Payment confirmation: When someone marks a payment as paid, the receiving person should be able to confirm that they have actually received it. The payment should only be marked as fully settled or removed from …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "settled_not_recorded"
+   ]
+  }
+ },
+ {
+  "id": "google_play:97e1e5aa-fed9-46ac-b197-9503d7a70fb9",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.tribab.tricount.android&hl=en_GB&gl=IN",
+  "text": "It is a great app that too for free but I've noticed that occasionally my Tricount disappears from my home screen even though I'm the one who has created it. I then have to use the link that I've shared to other people and then get added to the Tricount for it to appear again on my home screen.",
+  "engine": {
+   "relevant": false,
+   "barriers": []
+  }
+ },
+ {
+  "id": "google_play:e1e48b51-b383-4ccc-b6e9-a979d5f71bfb",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=cz.destil.settleup&hl=en&gl=IN",
+  "text": "Amazing app. Helped us manage our expenses. Very helpful on road trips also.",
+  "engine": {
+   "relevant": true,
+   "barriers": []
+  }
+ },
+ {
+  "id": "app_store:10864847002",
+  "source": "app_store",
+  "url": "https://apps.apple.com/sg/app/id458023433?see-all=reviews",
+  "text": "Good!. Can cause anxiety with the simplify debts function because it’s hard to track but you can turn that off. It does rely on everyone being vigilant about entering things into the group and logging when they settle up. So it is fiddly, but if your people are okay with that then it’s great.",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "settled_not_recorded",
+    "amount_doubt"
+   ]
+  }
+ },
+ {
+  "id": "google_play:40ca11bf-3f1e-47e9-980c-90d3be161436",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=com.tribab.tricount.android&hl=en_GB&gl=IN",
+  "text": "Would give 5 stars if it had a summary options to show what everyone is paying for. Or at least on the balance tab be able to click on the names and it would list where that total is coming from. Currently it just has a name and no proof of what that is covering unless you go through and click on each expense.",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "amount_doubt"
+   ]
+  }
+ },
+ {
+  "id": "google_play:32dc8984-8182-4e43-af5f-b5b6803229ad",
+  "source": "google_play",
+  "url": "https://play.google.com/store/apps/details?id=cz.destil.settleup&hl=en&gl=IN",
+  "text": "This app makes sharing expenses (traveling, events, meals) with family and friends so easy. It's truly amazing. What a great find!",
+  "engine": {
+   "relevant": true,
+   "barriers": []
+  }
+ },
+ {
+  "id": "hacker_news:9785746",
+  "source": "hacker_news",
+  "url": "https://news.ycombinator.com/item?id=9785746",
+  "text": "… nt salad, a main course, and dessert. Welp, this causes a huge disparity because the bill comes in and either you need to go line by line to get the total, then impose a line by line tip percentage for each person, and, surprise surprise, nobody has cash. So, how can all this be solved? Here are a few solutions. 1) If it's for the office, have the company pay for it. This is a really reasonable request. Expense it. It removes any question about who owes wh …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "amount_doubt",
+    "payment_friction"
+   ]
+  }
+ },
+ {
+  "id": "hacker_news:14833880",
+  "source": "hacker_news",
+  "url": "https://news.ycombinator.com/item?id=14833880",
+  "text": "… ompletely leaves out the inconvenience of planning a large gathering for friends and fronting all the money yourself. Yes, it may feel \"petty\" to be reminded to pay your share, but imagine if 12 people all owed you $50. I say it's petty to need to be reminded. Please, someone explain to me how splitting expenses is a negative thing. How is it petty? How is it more \"transaction\" and less \"relationship\"? …",
+  "engine": {
+   "relevant": true,
+   "barriers": [
+    "waiting_to_be_asked"
+   ]
+  }
+ }
+]

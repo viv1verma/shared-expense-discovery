@@ -1,0 +1,12 @@
+{
+  "name": "shared-expense-discovery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test tests/",
+    "eval": "node --env-file-if-exists=.env.local evals/run.mjs"
+  }
+}

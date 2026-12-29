@@ -1,0 +1,219 @@
+{
+ "collected_at": "2026-12-29T23:20:24",
+ "funnel": {
+  "fetched": 870,
+  "unique": 699,
+  "passed_screen": 258,
+  "relevant": 169,
+  "promo_removed": 7,
+  "used": 162
+ },
+ "used_by_source": {
+  "Store reviews, India": 74,
+  "Store reviews, other": 51,
+  "Community posts": 37
+ },
+ "unique_by_source": {
+  "Store reviews, India": 192,
+  "Articles (context only)": 2,
+  "Store reviews, other": 55,
+  "Community posts": 450
+ },
+ "with_barrier": 97,
+ "barrier_by_source": {
+  "Store reviews, India": 44,
+  "Store reviews, other": 34,
+  "Community posts": 19
+ },
+ "group": {
+  "unspecified": 68,
+  "family": 5,
+  "trip": 53,
+  "flatmates": 19,
+  "couple": 6,
+  "friends_local": 7,
+  "colleagues": 4
+ },
+ "speed": {
+  "unknown": 145,
+  "slow": 15,
+  "never": 2
+ },
+ "enabler": {
+  "clear_record": 40,
+  "one_treasurer": 5,
+  "agreed_rule": 2,
+  "trust": 3
+ },
+ "how": {
+  "unknown": 142,
+  "in_app": 7,
+  "offset": 8,
+  "cash": 1,
+  "transfer": 4
+ },
+ "barriers": [
+  {
+   "key": "app_friction",
+   "label": "App limits, paywall or bugs",
+   "public": 64,
+   "by_source": {
+    "Store reviews, India": 36,
+    "Store reviews, other": 28,
+    "Community posts": 0
+   },
+   "raw_share": 66,
+   "even_share": 55,
+   "survey": null
+  },
+  {
+   "key": "amount_doubt",
+   "label": "Unsure the amount is right",
+   "public": 17,
+   "by_source": {
+    "Store reviews, India": 10,
+    "Store reviews, other": 3,
+    "Community posts": 4
+   },
+   "raw_share": 18,
+   "even_share": 18,
+   "survey": 2
+  },
+  {
+   "key": "awkward_to_ask",
+   "label": "Awkward to ask",
+   "public": 5,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 0,
+    "Community posts": 5
+   },
+   "raw_share": 5,
+   "even_share": 9,
+   "survey": 4
+  },
+  {
+   "key": "waiting_to_be_asked",
+   "label": "Waiting to be asked",
+   "public": 5,
+   "by_source": {
+    "Store reviews, India": 1,
+    "Store reviews, other": 0,
+    "Community posts": 4
+   },
+   "raw_share": 5,
+   "even_share": 8,
+   "survey": 2
+  },
+  {
+   "key": "cannot_or_wont_pay",
+   "label": "Can't or won't pay",
+   "public": 4,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 0,
+    "Community posts": 4
+   },
+   "raw_share": 4,
+   "even_share": 7,
+   "survey": 2
+  },
+  {
+   "key": "settled_not_recorded",
+   "label": "Paid but not recorded, or the reverse",
+   "public": 4,
+   "by_source": {
+    "Store reviews, India": 1,
+    "Store reviews, other": 3,
+    "Community posts": 0
+   },
+   "raw_share": 4,
+   "even_share": 4,
+   "survey": null
+  },
+  {
+   "key": "payment_friction",
+   "label": "The transfer itself",
+   "public": 4,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 3,
+    "Community posts": 1
+   },
+   "raw_share": 4,
+   "even_share": 5,
+   "survey": null
+  },
+  {
+   "key": "no_agreed_terms",
+   "label": "Nobody agreed when or how",
+   "public": 3,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 0,
+    "Community posts": 3
+   },
+   "raw_share": 3,
+   "even_share": 5,
+   "survey": 5
+  },
+  {
+   "key": "assumed_to_balance",
+   "label": "Assumed it balances out",
+   "public": 2,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 0,
+    "Community posts": 2
+   },
+   "raw_share": 2,
+   "even_share": 4,
+   "survey": 3
+  },
+  {
+   "key": "too_small",
+   "label": "Too small to raise",
+   "public": 1,
+   "by_source": {
+    "Store reviews, India": 0,
+    "Store reviews, other": 0,
+    "Community posts": 1
+   },
+   "raw_share": 1,
+   "even_share": 2,
+   "survey": 2
+  }
+ ],
+ "survey": {
+  "responses": 10,
+  "shared_3m": 9,
+  "described_slow": 7,
+  "recent_time": {
+   "8 to 30 days": 5,
+   "Same day": 2,
+   "1 to 7 days": 2
+  },
+  "tracked_by": {
+   "WhatsApp or another chat": 5,
+   "Splitwise or another splitting app": 1,
+   "We just remembered it": 2,
+   "Bill split in Google Pay, PhonePe, Paytm or CRED": 1
+  },
+  "tracked_by_over_7": {
+   "WhatsApp or another chat": 4,
+   "Bill split in Google Pay, PhonePe, Paytm or CRED": 1
+  },
+  "slow_by_agreement": {
+   "clear date": {
+    "n": 2,
+    "short_of_money": 2,
+    "not_easy_to_ask": 0
+   },
+   "vague or none": {
+    "n": 5,
+    "short_of_money": 0,
+    "not_easy_to_ask": 4
+   }
+  }
+ }
+}

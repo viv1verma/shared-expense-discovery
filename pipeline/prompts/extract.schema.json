@@ -1,0 +1,127 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "results"
+ ],
+ "properties": {
+  "results": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "relevant",
+     "kind",
+     "group_type",
+     "role",
+     "speed",
+     "settled_how",
+     "barriers",
+     "enabler",
+     "quote",
+     "confidence"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "relevant": {
+      "type": "boolean"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "firsthand",
+       "opinion",
+       "promo",
+       "feature_request",
+       "other"
+      ]
+     },
+     "group_type": {
+      "type": "string",
+      "enum": [
+       "trip",
+       "flatmates",
+       "couple",
+       "colleagues",
+       "family",
+       "friends_local",
+       "unspecified"
+      ]
+     },
+     "role": {
+      "type": "string",
+      "enum": [
+       "payer",
+       "ower",
+       "both",
+       "unknown"
+      ]
+     },
+     "speed": {
+      "type": "string",
+      "enum": [
+       "quick",
+       "slow",
+       "never",
+       "unknown"
+      ]
+     },
+     "settled_how": {
+      "type": "string",
+      "enum": [
+       "in_app",
+       "transfer",
+       "cash",
+       "offset",
+       "unknown"
+      ]
+     },
+     "barriers": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "no_agreed_terms",
+        "awkward_to_ask",
+        "waiting_to_be_asked",
+        "assumed_to_balance",
+        "too_small",
+        "amount_doubt",
+        "cannot_or_wont_pay",
+        "app_friction",
+        "payment_friction",
+        "settled_not_recorded"
+       ]
+      }
+     },
+     "enabler": {
+      "type": "string",
+      "enum": [
+       "agreed_rule",
+       "paid_on_the_spot",
+       "clear_record",
+       "trust",
+       "one_treasurer",
+       "none"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     },
+     "confidence": {
+      "type": "string",
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,390 @@
+{
+ "collected_at": "2026-12-29T23:20:24",
+ "fetched": 870,
+ "after_dedupe": 699,
+ "runs": [
+  {
+   "source": "app_store",
+   "query": [
+    "Settle Up",
+    "737534985",
+    "in"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splid",
+    "991473495",
+    "in"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitkaro",
+    "1573115695",
+    "in"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitwise",
+    "458023433",
+    "ae"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitwise",
+    "458023433",
+    "gb"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitwise",
+    "458023433",
+    "in"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitwise",
+    "458023433",
+    "sg"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Splitwise",
+    "458023433",
+    "us"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "app_store",
+   "query": [
+    "Tricount",
+    "349866256",
+    "in"
+   ],
+   "fetched": 10
+  },
+  {
+   "source": "article",
+   "query": [
+    "https://tricount.com/blog/how-do-you-split-travel-expenses-with-friends-in-india-goa-manali-jaipur"
+   ],
+   "fetched": 1
+  },
+  {
+   "source": "article",
+   "query": [
+    "https://www.harpersbazaar.in/culture/story/why-is-going-50-50-with-friends-awkward-1378559-2026-04-20"
+   ],
+   "fetched": 1
+  },
+  {
+   "source": "article",
+   "query": [
+    "https://yourstory.com/2015/11/app-fridays-knodues/"
+   ],
+   "fetched": 0,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Google Pay",
+    "com.google.android.apps.nbu.paisa.user",
+    "en",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Google Pay",
+    "com.google.android.apps.nbu.paisa.user",
+    "en_GB",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Google Pay",
+    "com.google.android.apps.nbu.paisa.user",
+    "hi",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "PhonePe",
+    "com.phonepe.app",
+    "en",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "PhonePe",
+    "com.phonepe.app",
+    "en_GB",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "PhonePe",
+    "com.phonepe.app",
+    "hi",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Settle Up",
+    "cz.destil.settleup",
+    "en",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Settle Up",
+    "cz.destil.settleup",
+    "en_GB",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Settle Up",
+    "cz.destil.settleup",
+    "hi",
+    "IN"
+   ],
+   "fetched": 0
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "en",
+    "GB"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "en",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "en",
+    "SG"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "en",
+    "US"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "en_GB",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Splitwise",
+    "com.Splitwise.SplitwiseMobile",
+    "hi",
+    "IN"
+   ],
+   "fetched": 8
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Tricount",
+    "com.tribab.tricount.android",
+    "en",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Tricount",
+    "com.tribab.tricount.android",
+    "en_GB",
+    "IN"
+   ],
+   "fetched": 20
+  },
+  {
+   "source": "google_play",
+   "query": [
+    "Tricount",
+    "com.tribab.tricount.android",
+    "hi",
+    "IN"
+   ],
+   "fetched": 2
+  },
+  {
+   "source": "hacker_news",
+   "query": [
+    "friends pay back venmo awkward"
+   ],
+   "fetched": 0
+  },
+  {
+   "source": "hacker_news",
+   "query": [
+    "roommates owe money"
+   ],
+   "fetched": 200
+  },
+  {
+   "source": "hacker_news",
+   "query": [
+    "splitting expenses friends"
+   ],
+   "fetched": 24
+  },
+  {
+   "source": "hacker_news",
+   "query": [
+    "splitwise"
+   ],
+   "fetched": 175
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "interpersonal",
+    "ask friend pay back"
+   ],
+   "fetched": 33
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "interpersonal",
+    "friend owes money"
+   ],
+   "fetched": 11
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "interpersonal",
+    "group trip money"
+   ],
+   "fetched": 2
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "interpersonal",
+    "roommate bills pay"
+   ],
+   "fetched": 8
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "interpersonal",
+    "split bill friends"
+   ],
+   "fetched": 6
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "money",
+    "roommate expenses split"
+   ],
+   "fetched": 4
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "money",
+    "splitting bills friends"
+   ],
+   "fetched": 3
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "money",
+    "splitwise"
+   ],
+   "fetched": 2
+  },
+  {
+   "source": "stack_exchange",
+   "query": [
+    "travel",
+    "split expenses group"
+   ],
+   "fetched": 0
+  }
+ ]
+}
